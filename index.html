@@ -337,7 +337,7 @@ $('kseg').onclick = e => { const b = e.target.closest('button'); if (!b) return;
 $('swRes').onclick = () => { st.reserve = !st.reserve; save(); render(); };
 $('scrim').onclick = closeSheet; $('shX').onclick = closeSheet;
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
-/* ---------- расходы: Руслан вносит траты, видно, где перерасход ---------- */
+/* ---------- расходы: вносим траты, видно, где перерасход ---------- */
 const SPK = 'trip2027.spend';
 const CUR = {kzt:{n:'₸', k:1}, usd:{n:'$', k:DATA.rate}, thb:{n:'бат', k:14.5}, vnd:{n:'донг', k:0.019}};
 const CATS = [['flights','Перелёты'],['stays','Жильё'],['food','Еда'],['fun','Бары, развлечения'],['extras','Лодки, багаж, связь'],['ground','Переезды, паромы'],['bike','Байк и бензин'],['other','Другое']];
